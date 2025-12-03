@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Password Strength Checker</h2>
+
+        <input type="password" id="password" placeholder="Type your password...">
+
+        <div class="strength-box">
+            <span id="strength-text">Strength: None</span>
+            <div class="meter">
+                <div id="meter-fill"></div>
+            </div>
+        </div>
+
+        <ul class="rules">
+            <li id="len">✔ Minimum 8 characters</li>
+            <li id="lower">✔ Lowercase letter</li>
+            <li id="upper">✔ Uppercase letter</li>
+            <li id="num">✔ Number</li>
+            <li id="sym">✔ Symbol</li>
+        </ul>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
